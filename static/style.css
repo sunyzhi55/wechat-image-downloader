@@ -1,0 +1,188 @@
+/* 页面整体 */
+body {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 主卡片容器 */
+.main-card {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 128, 96, 0.15);
+  padding: 2.5rem;
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* 动画 */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* 标题 */
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #059669;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+/* 输入框组 */
+.input-group {
+  text-align: left;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.input-box {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+  margin-top: 0.4rem;
+  transition: box-shadow 0.2s ease;
+}
+
+.input-box:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.4);
+}
+
+/* 按钮 */
+.download-btn {
+  margin-top: 1.2rem;
+  background: linear-gradient(to right, #10b981, #059669);
+  color: white;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.download-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(5, 150, 105, 0.3);
+}
+
+/* ZIP下载按钮 */
+.zip-download-btn {
+  background: linear-gradient(to right, #f59e0b, #d97706);
+  color: white;
+  padding: 0.7rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zip-download-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(245, 158, 11, 0.3);
+}
+
+/* 状态文字 */
+.status-text {
+  font-size: 0.9rem;
+  color: #475569;
+  text-align: center;
+}
+
+/* 图片容器 */
+.image-container {
+  transition: transform 0.3s ease;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.image-container:hover {
+  transform: scale(1.03);
+}
+
+/* 弹窗 */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popup-content {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: popUp 0.3s ease-in-out;
+  max-width: 90%;
+  width: 400px;
+}
+
+@keyframes popUp {
+  from {transform: scale(0.9); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.close-btn {
+  background: #10b981;
+  color: white;
+  padding: 0.7rem 1rem;
+  border-radius: 0.5rem;
+  transition: background 0.2s ease;
+  font-weight: 500;
+}
+
+.close-btn:hover {
+  background: #059669;
+}
+
+.zip-popup-btn {
+  background: #f59e0b;
+  color: white;
+  padding: 0.7rem 1rem;
+  border-radius: 0.5rem;
+  transition: background 0.2s ease;
+  font-weight: 500;
+}
+
+.zip-popup-btn:hover {
+  background: #d97706;
+}
+
+/* 响应式设计 */
+@media (max-width: 640px) {
+  .main-card {
+    padding: 1.5rem;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .popup-content {
+    padding: 1.2rem 1.5rem;
+  }
+}
