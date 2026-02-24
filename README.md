@@ -34,7 +34,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yourusername/wechat-image-downloader.git
+git clone https://github.com/sunyzhi55/wechat-image-downloader.git
 cd wechat-image-downloader
 ```
 
@@ -44,10 +44,6 @@ cd wechat-image-downloader
 pip install -r requirements.txt
 ```
 
-> 如果没有requirements.txt文件，手动安装依赖：
-```bash
-pip install flask requests beautifulsoup4 lxml
-```
 
 ### 3. 运行应用
 
@@ -173,8 +169,8 @@ HEADERS = {         # 请求头配置
 
 如有问题或建议，欢迎通过以下方式联系：
 
-- 提交 [Issue](https://github.com/yourusername/wechat-image-downloader/issues)
-- 发送邮件至：your-email@example.com
+- 提交 [Issue](https://github.com/sunyzhi55/wechat-image-downloader/issues)
+
 
 ## 🙏 致谢
 
